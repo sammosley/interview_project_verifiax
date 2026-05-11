@@ -1,0 +1,20 @@
+# ── Cloud providers ──────────────────────────────────────────────────────────
+# llm_provider: "anthropic"
+# model_name: "claude-sonnet-4-6"
+# api_key set via ANTHROPIC_API_KEY env var  (or OPENAI_API_KEY for openai)
+
+# ── Local / free testing with Ollama ─────────────────────────────────────────
+# 1. Install Ollama: https://ollama.com
+# 2. Pull a model:  ollama pull llama3.2
+# 3. Start server:  ollama serve        (runs on http://localhost:11434)
+# 4. Set below:
+llm_provider: "ollama"
+model_name: "llama3.2"
+ollama_base_url: "http://localhost:11434"
+
+# ── Shared settings ───────────────────────────────────────────────────────────
+temperature: 0.2
+database_path: "automation.db"
+use_llm_for_testplan: true
+use_llm_for_code: true
+use_llm_for_tests: true

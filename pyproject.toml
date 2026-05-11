@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "task-automation"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "langchain-anthropic>=0.2",
+    "langchain-openai>=0.2",
+    "langchain-ollama>=0.2",
+    "networkx>=3.3",
+    "sqlalchemy>=2.0",
+    "pdfplumber>=0.11",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "typer>=0.12",
+    "pytest>=8.2",
+    "pytest-json-report>=1.5",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+task-automation = "task_automation.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
