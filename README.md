@@ -1,4 +1,4 @@
-# interview_project_verifiax
+# interview_project_verifaix
 
 **Designed and built by Samantha Mosley**
 
